@@ -2,8 +2,7 @@
 
 ***
 
-This is a mini-tutorial on how to use the muLISP compiler.  
-_The wiki is written in Russian language._
+Руководство по использованию компилятора muLISP.
 
 ***
 
